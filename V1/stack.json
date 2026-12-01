@@ -1,0 +1,73 @@
+[
+  {
+    "id": "C01",
+    "order": 1,
+    "isPublished": true,
+    "kind": "languages",
+    "skills": [
+      { "id": "S01", "name": "Swift", "level": "core", "since": 2016, "evidence": ["F10 Software", "Lume Tecnologia", "Lagash", "Globant"] },
+      { "id": "S02", "name": "Objective-C", "level": "solid", "since": 2013, "lastUsed": 2018, "evidence": ["Arkiteck", "Consis International", "GMS SA"] },
+      { "id": "S03", "name": "Kotlin", "level": "solid", "since": 2019, "evidence": ["DevMaker", "F10 Software"] },
+      { "id": "S04", "name": "Java", "level": "solid", "since": 2014, "lastUsed": 2016, "evidence": ["Consis International"] }
+    ]
+  },
+  {
+    "id": "C02",
+    "order": 2,
+    "isPublished": true,
+    "kind": "ui",
+    "skills": [
+      { "id": "S05", "name": "UIKit", "level": "core", "since": 2013, "evidence": ["Arkiteck", "Globant", "Lume Tecnologia", "F10 Software"] },
+      { "id": "S06", "name": "SwiftUI", "level": "solid", "evidence": ["F10 Software", "iEdu"] },
+      { "id": "S07", "name": "Android (Kotlin / Java)", "level": "solid", "since": 2014, "evidence": ["Consis International", "DevMaker", "F10 Software"] },
+      { "id": "S08", "name": "Flutter", "level": "exploring", "evidence": [] }
+    ]
+  },
+  {
+    "id": "C03",
+    "order": 3,
+    "isPublished": true,
+    "kind": "architecture",
+    "skills": [
+      { "id": "S09", "name": "MVVM", "level": "core", "since": 2013, "evidence": ["Arkiteck", "Consis International", "Globant", "iEdu"] },
+      { "id": "S10", "name": "MVP", "level": "solid", "since": 2019, "evidence": ["F10 Software", "Lagash", "DevMaker"] },
+      { "id": "S11", "name": "VIPER", "level": "solid", "since": 2021, "lastUsed": 2022, "evidence": ["Lume Tecnologia"] },
+      { "id": "S12", "name": "White-label / multi-target builds", "level": "solid", "evidence": ["F10 Software"] }
+    ]
+  },
+  {
+    "id": "C04",
+    "order": 4,
+    "isPublished": true,
+    "kind": "data",
+    "skills": [
+      { "id": "S13", "name": "Core Data", "level": "solid", "since": 2013, "lastUsed": 2019, "evidence": ["Arkiteck", "Lagash", "Globant"] },
+      { "id": "S14", "name": "Firebase", "level": "solid", "since": 2016, "evidence": ["GlobalR", "Lagash", "F10 Software"] },
+      { "id": "S15", "name": "Alamofire", "level": "solid", "since": 2016, "evidence": ["GlobalR", "Lagash", "F10 Software"] },
+      { "id": "S16", "name": "GraphQL / Apollo", "level": "solid", "since": 2019, "evidence": ["DevMaker", "myHonda"] }
+    ]
+  },
+  {
+    "id": "C05",
+    "order": 5,
+    "isPublished": true,
+    "kind": "delivery",
+    "skills": [
+      { "id": "S17", "name": "CocoaPods", "level": "solid", "since": 2014, "evidence": ["Consis International", "Lagash", "F10 Software"] },
+      { "id": "S18", "name": "Swift Package Manager", "level": "solid", "since": 2019, "evidence": ["DevMaker", "F10 Software"] },
+      { "id": "S19", "name": "Git", "level": "solid", "since": 2016, "evidence": ["GlobalR", "DevMaker"] }
+    ]
+  },
+  {
+    "id": "C06",
+    "order": 6,
+    "isPublished": true,
+    "kind": "emerging",
+    "skills": [
+      { "id": "S20", "name": "On-device AI (Foundation Models)", "level": "exploring", "since": 2026, "evidence": ["iEdu"] },
+      { "id": "S21", "name": "StoreKit 2", "level": "exploring", "since": 2026, "evidence": ["iEdu"] },
+      { "id": "S22", "name": "Unity3D", "level": "exploring", "evidence": [] },
+      { "id": "S23", "name": "Arduino", "level": "exploring", "evidence": [] }
+    ]
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "isAvailable": true,
+  "greeting": {
+    "en": "Hi Eduardo! I saw your iEdu app and I'd like to talk.",
+    "es": "¡Hola Eduardo! Vi tu app iEdu y me gustaría hablar.",
+    "pt": "Oi Eduardo! Vi seu app iEdu e gostaria de conversar."
+  },
+  "channels": [
+    { "id": "CH02", "kind": "instagram", "handle": "@eduh.dev", "url": "https://www.instagram.com/eduh.dev" }
+  ]
+}

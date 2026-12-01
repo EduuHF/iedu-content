@@ -1,0 +1,191 @@
+[
+  {
+    "id": "E01",
+    "order": 1,
+    "isPublished": true,
+    "company": "F10 Software",
+    "role": "Mobile Software Architect",
+    "start": "2020-01",
+    "location": "Curitiba, Brazil",
+    "isLeadership": true,
+    "context": {
+      "en": "Architecture and module design for SmartAluno, a white-label school app shipped to multiple schools. Also new features, best practices and releases on iOS and Android.",
+      "es": "Diseño de arquitectura y de módulos de SmartAluno, una app escolar white-label distribuida a varios colegios. También nuevas funcionalidades, buenas prácticas y publicación de versiones en iOS y Android.",
+      "pt": "Arquitetura e design de módulos do SmartAluno, um app escolar white-label distribuído a várias escolas. Também novas funcionalidades, boas práticas e entrega de versões em iOS e Android."
+    },
+    "achievements": [],
+    "techList": ["Swift", "SwiftUI", "Kotlin", "UIKit", "MVP", "Firebase", "Alamofire", "SPM", "CocoaPods"],
+    "projectIds": ["P02"]
+  },
+  {
+    "id": "E02",
+    "order": 2,
+    "isPublished": false,
+    "company": "Stefanini",
+    "role": "iOS/Android Developer",
+    "type": "consultancy",
+    "start": "2023",
+    "achievements": [],
+    "techList": [],
+    "projectIds": []
+  },
+  {
+    "id": "E03",
+    "order": 3,
+    "isPublished": false,
+    "company": "NTT Data",
+    "role": "iOS Developer",
+    "type": "consultancy",
+    "start": "2021",
+    "achievements": [],
+    "techList": [],
+    "projectIds": []
+  },
+  {
+    "id": "E04",
+    "order": 4,
+    "isPublished": true,
+    "company": "Lume Tecnologia",
+    "role": "iOS Developer",
+    "start": "2021-01",
+    "end": "2022-01",
+    "location": "Curitiba, Brazil",
+    "context": {
+      "en": "Senff: card app. Statement and balance, block a card, places that accept it, best purchase day and invoice due date.",
+      "es": "Senff: app de tarjeta. Extracto y saldo, bloqueo de tarjeta, comercios que la aceptan, mejor día de compra y vencimiento de la factura.",
+      "pt": "Senff: app de cartão. Extrato e saldo, bloqueio de cartão, locais que o aceitam, melhor dia de compra e vencimento da fatura."
+    },
+    "achievements": [],
+    "techList": ["Swift", "UIKit", "VIPER", "Alamofire", "Firebase", "CocoaPods"],
+    "projectIds": ["P06"]
+  },
+  {
+    "id": "E05",
+    "order": 5,
+    "isPublished": true,
+    "company": "DevMaker",
+    "role": "iOS/Android Developer",
+    "type": "consultancy",
+    "start": "2019-08",
+    "end": "2019-12",
+    "location": "Curitiba, Brazil",
+    "context": {
+      "en": "Software factory: delivered several small and large apps for different clients.",
+      "es": "Fábrica de software: entrega de varias apps, pequeñas y grandes, para distintos clientes.",
+      "pt": "Fábrica de software: entrega de vários apps, pequenos e grandes, para diferentes clientes."
+    },
+    "achievements": [],
+    "techList": ["Swift", "Kotlin", "MVP", "MVVM", "Core Data", "GraphQL", "Firebase", "SPM", "CocoaPods"],
+    "projectIds": []
+  },
+  {
+    "id": "E06",
+    "order": 6,
+    "isPublished": true,
+    "company": "Lagash",
+    "role": "Senior iOS Developer",
+    "type": "consultancy",
+    "start": "2019-01",
+    "end": "2019-07",
+    "location": "Buenos Aires, Argentina",
+    "context": {
+      "en": "Flixxo: free micro-series platform for mobile, with a blockchain-based token that rewards engagement.",
+      "es": "Flixxo: plataforma gratuita de microseries para móvil, con un token basado en blockchain que premia la participación.",
+      "pt": "Flixxo: plataforma gratuita de microsséries para celular, com um token baseado em blockchain que recompensa o engajamento."
+    },
+    "achievements": [],
+    "techList": ["Swift", "MVP", "Core Data", "Firebase", "Alamofire", "CocoaPods"],
+    "projectIds": ["P07"]
+  },
+  {
+    "id": "E07",
+    "order": 7,
+    "isPublished": true,
+    "company": "Globant",
+    "role": "iOS Developer",
+    "type": "consultancy",
+    "start": "2018-04",
+    "end": "2018-11",
+    "location": "Buenos Aires, Argentina",
+    "context": {
+      "en": "Deloitte dSpace: lets employees reserve desks, meeting rooms and other spaces.",
+      "es": "Deloitte dSpace: permite reservar puestos, salas de reuniones y otros espacios.",
+      "pt": "Deloitte dSpace: permite reservar mesas, salas de reunião e outros espaços."
+    },
+    "achievements": [],
+    "techList": ["Swift", "MVVM", "Core Data", "Firebase", "Alamofire", "CocoaPods"],
+    "projectIds": ["P08"]
+  },
+  {
+    "id": "E08",
+    "order": 8,
+    "isPublished": true,
+    "company": "GMS SA",
+    "role": "iOS Developer",
+    "start": "2017-05",
+    "end": "2018-03",
+    "location": "Buenos Aires, Argentina",
+    "context": {
+      "en": "Osecac: health-insurance app to consult medications, prescriptions and other member information.",
+      "es": "Osecac: app de obra social para consultar medicamentos, recetas y otra información del afiliado.",
+      "pt": "Osecac: app de plano de saúde para consultar medicamentos, receitas e outras informações do associado."
+    },
+    "achievements": [],
+    "techList": ["Swift", "Objective-C", "Firebase", "Alamofire", "CocoaPods"],
+    "projectIds": ["P09"]
+  },
+  {
+    "id": "E09",
+    "order": 9,
+    "isPublished": true,
+    "company": "GlobalR",
+    "role": "iOS Developer",
+    "start": "2016-01",
+    "end": "2017-01",
+    "location": "Caracas, Venezuela",
+    "context": {
+      "en": "CROrganico: marketplace to buy organic food directly from the producer.",
+      "es": "CROrganico: mercado para comprar alimentos orgánicos directamente del productor.",
+      "pt": "CROrganico: marketplace para comprar alimentos orgânicos diretamente do produtor."
+    },
+    "achievements": [],
+    "techList": ["Swift", "Core Data", "Firebase", "Alamofire", "CocoaPods"],
+    "projectIds": ["P10"]
+  },
+  {
+    "id": "E10",
+    "order": 10,
+    "isPublished": true,
+    "company": "Consis International",
+    "role": "iOS/Android/BlackBerry Developer",
+    "start": "2014-11",
+    "end": "2016-03",
+    "location": "Caracas, Venezuela",
+    "context": {
+      "en": "VitalMovil: insurance app to track issues with the insurer and raise expert reports after an accident.",
+      "es": "VitalMovil: app de seguros para dar seguimiento a incidencias con la aseguradora y generar peritajes tras un accidente.",
+      "pt": "VitalMovil: app de seguros para acompanhar ocorrências com a seguradora e registrar laudos periciais após um acidente."
+    },
+    "achievements": [],
+    "techList": ["Objective-C", "Java", "MVVM", "Gradle", "CocoaPods"],
+    "projectIds": ["P11"]
+  },
+  {
+    "id": "E11",
+    "order": 11,
+    "isPublished": true,
+    "company": "Arkiteck",
+    "role": "iOS Developer",
+    "start": "2013-11",
+    "end": "2014-10",
+    "location": "Caracas, Venezuela",
+    "context": {
+      "en": "iCatalogo: e-commerce app selling sports clothing.",
+      "es": "iCatalogo: app de comercio electrónico de ropa deportiva.",
+      "pt": "iCatalogo: app de e-commerce de roupas esportivas."
+    },
+    "achievements": [],
+    "techList": ["Objective-C", "Core Data", "MVVM"],
+    "projectIds": ["P12"]
+  }
+]

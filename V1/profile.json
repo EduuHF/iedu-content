@@ -1,0 +1,41 @@
+{
+  "name": "Eduardo Herrera",
+  "role": "Mobile Software Architect",
+  "location": "Curitiba, Brazil",
+  "tagline": {
+    "en": "Crafting mobile experiences, one line of code at a time.",
+    "es": "Creando experiencias móviles, una línea de código a la vez.",
+    "pt": "Criando experiências móveis, uma linha de código por vez."
+  },
+  "summary": {
+    "en": "Mobile developer with 12+ years building iOS and Android apps for insurance, banking and cards, health, education, e-commerce and corporate clients in Venezuela, Argentina and Brazil. Owns architecture and module design on a white-label app shipped to multiple schools. Hands-on with UIKit, SwiftUI and Kotlin, and with MVVM, MVP and VIPER.",
+    "es": "Desarrollador mobile con más de 12 años creando apps iOS y Android para clientes de seguros, banca y tarjetas, salud, educación, comercio electrónico y corporativos en Venezuela, Argentina y Brasil. Responsable de la arquitectura y del diseño de módulos de una app white-label distribuida a varios colegios. Con experiencia práctica en UIKit, SwiftUI y Kotlin, y en MVVM, MVP y VIPER.",
+    "pt": "Desenvolvedor mobile com mais de 12 anos criando apps iOS e Android para clientes de seguros, bancos e cartões, saúde, educação, e-commerce e corporativos na Venezuela, Argentina e Brasil. Responsável pela arquitetura e pelo design de módulos de um app white-label distribuído a várias escolas. Experiência prática em UIKit, SwiftUI e Kotlin, e em MVVM, MVP e VIPER."
+  },
+  "education": [
+    {
+      "id": "ED1",
+      "institution": "IUTEPI",
+      "degree": {
+        "en": "Higher Technician (TSU) in Systems Analysis, web focus",
+        "es": "Técnico Superior Universitario (TSU) en Análisis de Sistemas, mención Web",
+        "pt": "Técnico Superior (TSU) em Análise de Sistemas, ênfase em Web"
+      },
+      "start": 2008,
+      "end": 2013
+    }
+  ],
+  "certifications": [
+    { "id": "CE1", "name": "App Evolution With Swift" }
+  ],
+  "languages": [
+    { "code": "es", "level": "native" },
+    { "code": "pt", "level": "professional" },
+    { "code": "en", "level": "limited", "isPublished": false }
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/in/eduardoherreradeveloper",
+    "github": "https://github.com/Edu-HF",
+    "portfolio": "https://soulfade.wixsite.com/eduardoherrera"
+  }
+}
