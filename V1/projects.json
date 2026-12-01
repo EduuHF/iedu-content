@@ -1,26 +1,205 @@
-{
-  "schemaVersion": 1,
-  "items": [
-    {
-      "id": "P02",
-      "order": 1,
-      "isPublished": true,
-      "name": "F10 SmartAluno",
-      "role": "Mobile Software Architect",
-      "isLeadership": true,
-      "sector": "education",
-      "employer": "F10 Software",
-      "platforms": ["ios", "android"],
-      "techList": ["Swift", "SwiftUI", "Kotlin", "MVP"],
-      "summary": {
-        "en": "White-label school app: activities, classroom content, tasks and events, shipped to multiple schools with their own branding.",
-        "es": "App escolar white-label: actividades, contenido de clase, tareas y eventos, distribuida a varios colegios con su propia marca.",
-        "pt": "App escolar white-label: atividades, conteúdo de aula, tarefas e eventos, distribuído a várias escolas com marca própria."
-      },
-      "media": [
-        { "id": "m1", "type": "image", "path": "media/P02/screen1.jpg" },
-        { "id": "m2", "type": "video", "path": "media/P02/demo.mp4", "posterPath": "media/P02/demo-poster.jpg" }
-      ]
-    }
-  ]
-}
+[
+  {
+    "id": "P02",
+    "order": 1,
+    "isPublished": true,
+    "name": "F10 SmartAluno",
+    "role": "Mobile Software Architect",
+    "isLeadership": true,
+    "sector": "education",
+    "employer": "F10 Software",
+    "platforms": ["ios", "android"],
+    "techList": ["Swift", "SwiftUI", "Kotlin", "MVP"],
+    "summary": {
+      "en": "White-label school app: activities, classroom content, tasks and events, shipped to multiple schools with their own branding.",
+      "es": "App escolar white-label: actividades, contenido de clase, tareas y eventos, distribuida a varios colegios con su propia marca.",
+      "pt": "App escolar white-label: atividades, conteúdo de aula, tarefas e eventos, distribuído a várias escolas com marca própria."
+    },
+    "media": [
+      { "id": "m1", "type": "image", "path": "media/P02/screen1.jpg" },
+      { "id": "m2", "type": "video", "path": "media/P02/demo.mp4", "posterPath": "media/P02/demo-poster.jpg" }
+    ]
+  },
+  {
+    "id": "P01",
+    "order": 2,
+    "isPublished": true,
+    "name": "myHonda",
+    "role": "Senior iOS/Android Developer",
+    "sector": "automotive",
+    "platforms": ["ios", "android"],
+    "techList": ["Swift", "GraphQL", "Apollo"],
+    "summary": {
+      "en": "Connected-vehicle app for Honda owners, with vehicle status and owner services.",
+      "es": "App de vehículo conectado para propietarios de Honda, con estado del vehículo y servicios para el dueño.",
+      "pt": "App de veículo conectado para proprietários da Honda, com status do veículo e serviços ao proprietário."
+    },
+    "media": []
+  },
+  {
+    "id": "P03",
+    "order": 3,
+    "isPublished": true,
+    "name": "BTG Pactual Bank",
+    "role": "Senior iOS Developer",
+    "sector": "finance",
+    "platforms": ["ios"],
+    "summary": {
+      "en": "Mobile banking app for BTG Pactual customers.",
+      "es": "App bancaria móvil para clientes de BTG Pactual.",
+      "pt": "App bancário para clientes do BTG Pactual."
+    },
+    "media": []
+  },
+  {
+    "id": "P04",
+    "order": 4,
+    "isPublished": true,
+    "name": "Modalmais Trader",
+    "role": "Senior iOS Developer",
+    "sector": "finance",
+    "platforms": ["ios"],
+    "summary": {
+      "en": "Investment trading app from Modalmais.",
+      "es": "App de trading e inversiones de Modalmais.",
+      "pt": "App de trading e investimentos da Modalmais."
+    },
+    "media": []
+  },
+  {
+    "id": "P05",
+    "order": 5,
+    "isPublished": true,
+    "name": "Parceiro Bees Brasil",
+    "role": "Senior iOS Developer",
+    "sector": "commerce",
+    "platforms": ["ios"],
+    "summary": {
+      "en": "Partner app for Bees Brasil.",
+      "es": "App para socios comerciales de Bees Brasil.",
+      "pt": "App para parceiros do Bees Brasil."
+    },
+    "media": []
+  },
+  {
+    "id": "P06",
+    "order": 6,
+    "isPublished": true,
+    "name": "Senff",
+    "role": "iOS Developer",
+    "sector": "finance",
+    "employer": "Lume Tecnologia",
+    "platforms": ["ios"],
+    "techList": ["Swift", "UIKit", "VIPER"],
+    "summary": {
+      "en": "Card app: check statement and balance, block a card, find places that accept it, and see the best purchase day and invoice due date.",
+      "es": "App de tarjeta: consulta el extracto y el saldo, bloquea la tarjeta, encuentra comercios que la aceptan y ve el mejor día de compra y el vencimiento de la factura.",
+      "pt": "App de cartão: consulte extrato e saldo, bloqueie o cartão, encontre locais que o aceitam e veja o melhor dia de compra e o vencimento da fatura."
+    },
+    "media": []
+  },
+  {
+    "id": "P08",
+    "order": 7,
+    "isPublished": true,
+    "name": "Deloitte dSpace",
+    "role": "iOS Developer",
+    "sector": "corporate",
+    "employer": "Globant",
+    "platforms": ["ios"],
+    "techList": ["Swift", "MVVM", "Core Data"],
+    "storeURL": "https://apps.apple.com/br/app/dspace/id1454000840",
+    "summary": {
+      "en": "Lets Deloitte employees reserve desks, meeting rooms and other spaces.",
+      "es": "Permite a los empleados de Deloitte reservar puestos, salas de reuniones y otros espacios.",
+      "pt": "Permite que funcionários da Deloitte reservem mesas, salas de reunião e outros espaços."
+    },
+    "media": []
+  },
+  {
+    "id": "P07",
+    "order": 8,
+    "isPublished": true,
+    "name": "Flixxo",
+    "role": "Senior iOS Developer",
+    "sector": "media",
+    "employer": "Lagash",
+    "platforms": ["ios"],
+    "techList": ["Swift", "MVP", "Core Data"],
+    "storeURL": "https://apps.apple.com/us/app/flixxo/id1447682880?l=es",
+    "summary": {
+      "en": "Free micro-series platform for mobile with a blockchain-based token that rewards attention and engagement.",
+      "es": "Plataforma gratuita de microseries para móvil con un token basado en blockchain que premia la atención y la participación.",
+      "pt": "Plataforma gratuita de microsséries para celular, com um token baseado em blockchain que recompensa atenção e engajamento."
+    },
+    "media": []
+  },
+  {
+    "id": "P09",
+    "order": 9,
+    "isPublished": true,
+    "name": "Osecac",
+    "role": "iOS Developer",
+    "sector": "insurance",
+    "employer": "GMS SA",
+    "platforms": ["ios"],
+    "techList": ["Swift", "Objective-C"],
+    "summary": {
+      "en": "Health-insurance app: consult medications, prescriptions and other member information.",
+      "es": "App de obra social: consulta de medicamentos, recetas y otra información del afiliado.",
+      "pt": "App de plano de saúde: consulta de medicamentos, receitas e outras informações do associado."
+    },
+    "media": []
+  },
+  {
+    "id": "P10",
+    "order": 10,
+    "isPublished": true,
+    "name": "CROrganico",
+    "role": "iOS Developer",
+    "sector": "commerce",
+    "employer": "GlobalR",
+    "platforms": ["ios"],
+    "techList": ["Swift", "Core Data"],
+    "summary": {
+      "en": "Marketplace to buy organic food directly from producers.",
+      "es": "Mercado para comprar alimentos orgánicos directamente del productor.",
+      "pt": "Marketplace para comprar alimentos orgânicos diretamente do produtor."
+    },
+    "media": []
+  },
+  {
+    "id": "P11",
+    "order": 11,
+    "isPublished": true,
+    "name": "VitalMovil",
+    "role": "iOS/Android/BlackBerry Developer",
+    "sector": "insurance",
+    "employer": "Consis International",
+    "platforms": ["ios", "android"],
+    "techList": ["Objective-C", "Java", "MVVM"],
+    "summary": {
+      "en": "Insurance-claims app: track issues with the insurer and raise expert reports after an accident.",
+      "es": "App de seguros: seguimiento de incidencias con la aseguradora y peritajes tras un accidente.",
+      "pt": "App de seguros: acompanhamento de ocorrências com a seguradora e laudos periciais após um acidente."
+    },
+    "media": []
+  },
+  {
+    "id": "P12",
+    "order": 12,
+    "isPublished": true,
+    "name": "iCatalogo",
+    "role": "iOS Developer",
+    "sector": "commerce",
+    "employer": "Arkiteck",
+    "platforms": ["ios"],
+    "techList": ["Objective-C", "Core Data", "MVVM"],
+    "summary": {
+      "en": "E-commerce app for sports clothing.",
+      "es": "App de comercio electrónico de ropa deportiva.",
+      "pt": "App de e-commerce de roupas esportivas."
+    },
+    "media": []
+  }
+]
