@@ -8,6 +8,7 @@
     "start": "2020-01",
     "location": "Curitiba, Brazil",
     "isLeadership": true,
+    "teamSize": 0,
     "context": {
       "en": "Architecture and module design for SmartAluno, a white-label school app shipped to multiple schools. Also new features, best practices and releases on iOS and Android.",
       "es": "Diseño de arquitectura y de módulos de SmartAluno, una app escolar white-label distribuida a varios colegios. También nuevas funcionalidades, buenas prácticas y publicación de versiones en iOS y Android.",
@@ -15,7 +16,14 @@
     },
     "achievements": [],
     "techList": ["Swift", "SwiftUI", "Kotlin", "UIKit", "MVP", "Firebase", "Alamofire", "SPM", "CocoaPods"],
-    "projectIds": ["P02"]
+    "projectIds": ["P02"],
+    "projectList": [
+      {
+        "id": "P02",
+        "name": "F10 Smart Aluno",
+        "storeURL": "https://apps.apple.com/br/app/f10-smart-aluno/id1316454299"
+      }
+    ]
   },
   {
     "id": "E02",
@@ -25,9 +33,17 @@
     "role": "iOS/Android Developer",
     "type": "consultancy",
     "start": "2023",
+    "teamSize": 0,
     "achievements": [],
-    "techList": [],
-    "projectIds": []
+    "techList": ["Swift", "SwiftUI", "Kotlin", "UIKit", "MVP", "VIPER", "Firebase", "Alamofire", "SPM", "CocoaPods"],
+    "projectIds": ["P01"],
+    "projectList": [
+      {
+        "id": "P01",
+        "name": "myHonda",
+        "storeURL": "https://apps.apple.com/br/app/myhonda/id1636936113"
+      }
+    ]
   },
   {
     "id": "E03",
@@ -37,9 +53,17 @@
     "role": "iOS Developer",
     "type": "consultancy",
     "start": "2021",
+    "teamSize": 0,
     "achievements": [],
-    "techList": [],
-    "projectIds": []
+    "techList": ["Swift", "SwiftUI", "Kotlin", "UIKit", "MVP", "Firebase", "Alamofire", "SPM", "CocoaPods"],
+    "projectIds": ["P05"],
+    "projectList": [
+      {
+        "id": "P05",
+        "name": "Parceiro Bees Brasil",
+        "storeURL": "https://apps.apple.com/br/app/parceiro-bees-brasil/id1487803580"
+      }
+    ]
   },
   {
     "id": "E04",
@@ -50,6 +74,7 @@
     "start": "2021-01",
     "end": "2022-01",
     "location": "Curitiba, Brazil",
+    "teamSize": 0,
     "context": {
       "en": "Senff: card app. Statement and balance, block a card, places that accept it, best purchase day and invoice due date.",
       "es": "Senff: app de tarjeta. Extracto y saldo, bloqueo de tarjeta, comercios que la aceptan, mejor día de compra y vencimiento de la factura.",
@@ -57,7 +82,14 @@
     },
     "achievements": [],
     "techList": ["Swift", "UIKit", "VIPER", "Alamofire", "Firebase", "CocoaPods"],
-    "projectIds": ["P06"]
+    "projectIds": ["P06"],
+    "projectList": [
+      {
+        "id": "P06",
+        "name": "Senff",
+        "storeURL": "https://apps.apple.com/br/app/senff-clientes-cart%C3%A3o-e/id1050643103"
+      }
+    ]
   },
   {
     "id": "E05",
@@ -69,6 +101,7 @@
     "start": "2019-08",
     "end": "2019-12",
     "location": "Curitiba, Brazil",
+    "teamSize": 0,
     "context": {
       "en": "Software factory: delivered several small and large apps for different clients.",
       "es": "Fábrica de software: entrega de varias apps, pequeñas y grandes, para distintos clientes.",
@@ -76,7 +109,8 @@
     },
     "achievements": [],
     "techList": ["Swift", "Kotlin", "MVP", "MVVM", "Core Data", "GraphQL", "Firebase", "SPM", "CocoaPods"],
-    "projectIds": []
+    "projectIds": [],
+    "projectList": []
   },
   {
     "id": "E06",
@@ -88,6 +122,7 @@
     "start": "2019-01",
     "end": "2019-07",
     "location": "Buenos Aires, Argentina",
+    "teamSize": 0,
     "context": {
       "en": "Flixxo: free micro-series platform for mobile, with a blockchain-based token that rewards engagement.",
       "es": "Flixxo: plataforma gratuita de microseries para móvil, con un token basado en blockchain que premia la participación.",
@@ -95,7 +130,14 @@
     },
     "achievements": [],
     "techList": ["Swift", "MVP", "Core Data", "Firebase", "Alamofire", "CocoaPods"],
-    "projectIds": ["P07"]
+    "projectIds": ["P07"],
+    "projectList": [
+      {
+        "id": "P07",
+        "name": "Flixxo",
+        "storeURL": "https://apps.apple.com/br/app/flixxo/id1447682880?l=en-GB"
+      }
+    ]
   },
   {
     "id": "E07",
@@ -107,6 +149,7 @@
     "start": "2018-04",
     "end": "2018-11",
     "location": "Buenos Aires, Argentina",
+    "teamSize": 0,
     "context": {
       "en": "Deloitte dSpace: lets employees reserve desks, meeting rooms and other spaces.",
       "es": "Deloitte dSpace: permite reservar puestos, salas de reuniones y otros espacios.",
@@ -114,7 +157,14 @@
     },
     "achievements": [],
     "techList": ["Swift", "MVVM", "Core Data", "Firebase", "Alamofire", "CocoaPods"],
-    "projectIds": ["P08"]
+    "projectIds": ["P08"],
+    "projectList": [
+      {
+        "id": "P08",
+        "name": "Deloitte dSpace",
+        "storeURL": "https://apps.apple.com/br/app/dspace/id1454000840?l=en-GB"
+      }
+    ]
   },
   {
     "id": "E08",
@@ -125,6 +175,7 @@
     "start": "2017-05",
     "end": "2018-03",
     "location": "Buenos Aires, Argentina",
+    "teamSize": 0,
     "context": {
       "en": "Osecac: health-insurance app to consult medications, prescriptions and other member information.",
       "es": "Osecac: app de obra social para consultar medicamentos, recetas y otra información del afiliado.",
@@ -132,7 +183,14 @@
     },
     "achievements": [],
     "techList": ["Swift", "Objective-C", "Firebase", "Alamofire", "CocoaPods"],
-    "projectIds": ["P09"]
+    "projectIds": ["P09"],
+    "projectList": [
+      {
+        "id": "P09",
+        "name": "Osecac",
+        "storeURL": "https://apps.apple.com/ar/app/mi-osecac/id6464329082"
+      }
+    ]
   },
   {
     "id": "E09",
@@ -143,6 +201,7 @@
     "start": "2016-01",
     "end": "2017-01",
     "location": "Caracas, Venezuela",
+    "teamSize": 0,
     "context": {
       "en": "CROrganico: marketplace to buy organic food directly from the producer.",
       "es": "CROrganico: mercado para comprar alimentos orgánicos directamente del productor.",
@@ -150,7 +209,14 @@
     },
     "achievements": [],
     "techList": ["Swift", "Core Data", "Firebase", "Alamofire", "CocoaPods"],
-    "projectIds": ["P10"]
+    "projectIds": ["P10"],
+    "projectList": [
+      {
+        "id": "P10",
+        "name": "CROrganico",
+        "storeURL": null
+      }
+    ]
   },
   {
     "id": "E10",
@@ -161,6 +227,7 @@
     "start": "2014-11",
     "end": "2016-03",
     "location": "Caracas, Venezuela",
+    "teamSize": 0,
     "context": {
       "en": "VitalMovil: insurance app to track issues with the insurer and raise expert reports after an accident.",
       "es": "VitalMovil: app de seguros para dar seguimiento a incidencias con la aseguradora y generar peritajes tras un accidente.",
@@ -168,7 +235,14 @@
     },
     "achievements": [],
     "techList": ["Objective-C", "Java", "MVVM", "Gradle", "CocoaPods"],
-    "projectIds": ["P11"]
+    "projectIds": ["P11"],
+    "projectList": [
+      {
+        "id": "P11",
+        "name": "VitalMovil",
+        "storeURL": null
+      }
+    ]
   },
   {
     "id": "E11",
@@ -179,6 +253,7 @@
     "start": "2013-11",
     "end": "2014-10",
     "location": "Caracas, Venezuela",
+    "teamSize": 0,
     "context": {
       "en": "iCatalogo: e-commerce app selling sports clothing.",
       "es": "iCatalogo: app de comercio electrónico de ropa deportiva.",
@@ -186,6 +261,13 @@
     },
     "achievements": [],
     "techList": ["Objective-C", "Core Data", "MVVM"],
-    "projectIds": ["P12"]
+    "projectIds": ["P12"],
+    "projectList": [
+      {
+        "id": "P12",
+        "name": "iCatalogo",
+        "storeURL": null
+      }
+    ]
   }
 ]
