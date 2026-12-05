@@ -6,6 +6,23 @@
     "pt": "Oi Eduardo! Vi seu app iEdu e gostaria de conversar."
   },
   "channels": [
-    { "id": "CH02", "kind": "instagram", "handle": "@eduh.dev", "url": "https://www.instagram.com/eduh.dev" }
+    {
+      "id": "CH01",
+      "kind": "whatsapp",
+      "handle": "+55 41 988545045",
+      "url": "https://wa.me/5541988545045"
+    },
+    {
+      "id": "CH02",
+      "kind": "instagram",
+      "handle": "@eduh.dev",
+      "url": "https://www.instagram.com/eduh.dev"
+    },
+    {
+      "id": "CH03",
+      "kind": "kofi",
+      "handle": "Edu ko-fi",
+      "url": "https://ko-fi.com/edukofi"
+    },
   ]
 }
