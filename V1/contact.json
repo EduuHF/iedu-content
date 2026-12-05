@@ -5,6 +5,9 @@
     "es": "¡Hola Eduardo! Vi tu app iEdu y me gustaría hablar.",
     "pt": "Oi Eduardo! Vi seu app iEdu e gostaria de conversar."
   },
+  "coffee": {
+    "displayPrice": "$3.00"
+  },
   "channels": [
     {
       "id": "CH01",
