@@ -1,0 +1,80 @@
+{
+  "profile": {
+    "name": "Eduardo Herrera",
+    "role": "Mobile App Developer",
+    "tagline": {
+      "en": "Crafting mobile experiences, one line of code at a time.",
+      "es": "Creando experiencias móviles, una línea de código a la vez.",
+      "pt": "Criando experiências móveis, uma linha de código por vez."
+    },
+    "photo": { "asset": "Edu" }
+  },
+  "nodes": [
+    {
+      "id": "experience",
+      "order": 1,
+      "isPublished": true,
+      "icon": "briefcase.fill",
+      "accent": "random",
+      "title": { "en": "Experience", "es": "Experiencia", "pt": "Experiência" },
+      "subtitle": {
+        "en": "A journey through mobile development.",
+        "es": "Un recorrido por el mundo mobile.",
+        "pt": "Uma jornada pelo mundo mobile."
+      }
+    },
+    {
+      "id": "projects",
+      "order": 2,
+      "isPublished": true,
+      "icon": "square.stack.3d.up.fill",
+      "accent": "random",
+      "title": { "en": "Projects", "es": "Proyectos", "pt": "Projetos" },
+      "subtitle": {
+        "en": "Ideas transformed into working products.",
+        "es": "Ideas hechas productos reales.",
+        "pt": "Ideias que viram produtos reais."
+      }
+    },
+    {
+      "id": "stacks",
+      "order": 3,
+      "isPublished": true,
+      "icon": "chevron.left.forwardslash.chevron.right",
+      "accent": "random",
+      "title": { "en": "Stack", "es": "Stack", "pt": "Stack" },
+      "subtitle": {
+        "en": "The tools behind every solution.",
+        "es": "Las herramientas de cada solución.",
+        "pt": "As ferramentas de cada solução."
+      }
+    },
+    {
+      "id": "aiAssistant",
+      "order": 4,
+      "isPublished": true,
+      "icon": "sparkles",
+      "accent": "random",
+      "title": { "en": "AI Assistant", "es": "Asistente IA", "pt": "Assistente IA" },
+      "subtitle": {
+        "en": "Meet my AI-powered digital assistant.",
+        "es": "Conoce a mi asistente con IA.",
+        "pt": "Conheça meu assistente com IA."
+      }
+    },
+    {
+      "id": "contact",
+      "order": 5,
+      "isPublished": true,
+      "icon": "paperplane.fill",
+      "accent": "random",
+      "title": { "en": "Contact", "es": "Contacto", "pt": "Contato" },
+      "subtitle": {
+        "en": "Let's build something great together.",
+        "es": "Construyamos algo genial juntos.",
+        "pt": "Vamos criar algo incrível juntos."
+      }
+    }
+  ],
+  "cv": { "isEnabled": true }
+}

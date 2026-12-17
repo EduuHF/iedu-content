@@ -37,5 +37,10 @@
     "linkedin": "https://www.linkedin.com/in/eduardoherreradeveloper",
     "github": "https://github.com/Edu-HF",
     "portfolio": "https://soulfade.wixsite.com/eduardoherrera"
-  }
+  },
+  "highlights": [
+    { "id": "H1", "value": "12+", "label": { "en": "Years in mobile", "es": "Años en mobile", "pt": "Anos em mobile" } },
+    { "id": "H2", "value": "3",   "label": { "en": "Countries", "es": "Países", "pt": "Países" } },
+    { "id": "H3", "value": "12",  "label": { "en": "Apps published", "es": "Apps publicadas", "pt": "Apps publicados" } }
+  ]
 }
