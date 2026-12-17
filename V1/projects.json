@@ -16,8 +16,11 @@
       "pt": "App escolar white-label: atividades, conteúdo de aula, tarefas e eventos, distribuído a várias escolas com marca própria."
     },
     "media": [
-      { "id": "m1", "type": "image", "path": "media/P02/screen1.jpg" },
-      { "id": "m2", "type": "video", "path": "media/P02/demo.mp4", "posterPath": "media/P02/demo-poster.jpg" }
+      { "id": "m1", "type": "image", "path": "media/P02/P02-01.png" },
+      { "id": "m2", "type": "image", "path": "media/P02/P02-02.png" },
+      { "id": "m3", "type": "image", "path": "media/P02/P02-03.png" },
+      { "id": "m4", "type": "image", "path": "media/P02/P02-04.png" },
+      { "id": "m5", "type": "video", "path": "media/P02/demo.mp4", "posterPath": "media/P02/demo-poster.jpg" }
     ]
   },
   {
@@ -34,7 +37,13 @@
       "es": "App de vehículo conectado para propietarios de Honda, con estado del vehículo y servicios para el dueño.",
       "pt": "App de veículo conectado para proprietários da Honda, com status do veículo e serviços ao proprietário."
     },
-    "media": []
+    "media": [
+      { "id": "m1", "type": "image", "path": "media/P01/P01-01.png" },
+      { "id": "m2", "type": "image", "path": "media/P01/P01-02.png" },
+      { "id": "m3", "type": "image", "path": "media/P01/P01-03.png" },
+      { "id": "m4", "type": "image", "path": "media/P01/P01-04.png" },
+      { "id": "m5", "type": "video", "path": "media/P01/demo.mp4", "posterPath": "media/P01/demo-poster.jpg" }
+    ]
   },
   {
     "id": "P03",
@@ -49,7 +58,13 @@
       "es": "App bancaria móvil para clientes de BTG Pactual.",
       "pt": "App bancário para clientes do BTG Pactual."
     },
-    "media": []
+    "media": [
+      { "id": "m1", "type": "image", "path": "media/P03/P03-01.png" },
+      { "id": "m2", "type": "image", "path": "media/P03/P03-02.png" },
+      { "id": "m3", "type": "image", "path": "media/P03/P03-03.png" },
+      { "id": "m4", "type": "image", "path": "media/P03/P03-04.png" },
+      { "id": "m5", "type": "video", "path": "media/P03/demo.mp4", "posterPath": "media/P03/demo-poster.jpg" }
+    ]
   },
   {
     "id": "P04",
