@@ -79,7 +79,13 @@
       "es": "App de trading e inversiones de Modalmais.",
       "pt": "App de trading e investimentos da Modalmais."
     },
-    "media": []
+    "media": [
+      { "id": "m1", "type": "image", "path": "media/P04/P04-01.png" },
+      { "id": "m2", "type": "image", "path": "media/P04/P04-02.png" },
+      { "id": "m3", "type": "image", "path": "media/P04/P04-03.png" },
+      { "id": "m4", "type": "image", "path": "media/P04/P04-04.png" },
+      { "id": "m5", "type": "video", "path": "media/P04/demo.mp4", "posterPath": "media/P04/demo-poster.jpg" }
+    ]
   },
   {
     "id": "P05",
@@ -94,7 +100,12 @@
       "es": "App para socios comerciales de Bees Brasil.",
       "pt": "App para parceiros do Bees Brasil."
     },
-    "media": []
+    "media": [
+      { "id": "m1", "type": "image", "path": "media/P05/P05-01.png" },
+      { "id": "m2", "type": "image", "path": "media/P05/P05-02.png" },
+      { "id": "m3", "type": "image", "path": "media/P05/P05-03.png" },
+      { "id": "m5", "type": "video", "path": "media/P05/demo.mp4", "posterPath": "media/P05/demo-poster.jpg" }
+    ]
   },
   {
     "id": "P06",
@@ -111,7 +122,12 @@
       "es": "App de tarjeta: consulta el extracto y el saldo, bloquea la tarjeta, encuentra comercios que la aceptan y ve el mejor día de compra y el vencimiento de la factura.",
       "pt": "App de cartão: consulte extrato e saldo, bloqueie o cartão, encontre locais que o aceitam e veja o melhor dia de compra e o vencimento da fatura."
     },
-    "media": []
+    "media": [
+      { "id": "m1", "type": "image", "path": "media/P06/P06-01.png" },
+      { "id": "m2", "type": "image", "path": "media/P06/P06-02.png" },
+      { "id": "m3", "type": "image", "path": "media/P06/P06-03.png" },
+      { "id": "m5", "type": "video", "path": "media/P06/demo.mp4", "posterPath": "media/P06/demo-poster.jpg" }
+    ]
   },
   {
     "id": "P08",
@@ -129,7 +145,13 @@
       "es": "Permite a los empleados de Deloitte reservar puestos, salas de reuniones y otros espacios.",
       "pt": "Permite que funcionários da Deloitte reservem mesas, salas de reunião e outros espaços."
     },
-    "media": []
+    "media": [
+      { "id": "m1", "type": "image", "path": "media/P08/P08-01.png" },
+      { "id": "m2", "type": "image", "path": "media/P08/P08-02.png" },
+      { "id": "m3", "type": "image", "path": "media/P08/P08-03.png" },
+      { "id": "m4", "type": "image", "path": "media/P08/P08-04.png" },
+      { "id": "m5", "type": "video", "path": "media/P08/demo.mp4", "posterPath": "media/P08/demo-poster.jpg" }
+    ]
   },
   {
     "id": "P07",
@@ -147,7 +169,12 @@
       "es": "Plataforma gratuita de microseries para móvil con un token basado en blockchain que premia la atención y la participación.",
       "pt": "Plataforma gratuita de microsséries para celular, com um token baseado em blockchain que recompensa atenção e engajamento."
     },
-    "media": []
+    "media": [
+      { "id": "m1", "type": "image", "path": "media/P07/P07-01.png" },
+      { "id": "m2", "type": "image", "path": "media/P07/P07-02.png" },
+      { "id": "m3", "type": "image", "path": "media/P07/P07-03.png" },
+      { "id": "m5", "type": "video", "path": "media/P07/demo.mp4", "posterPath": "media/P07/demo-poster.jpg" }
+    ]
   },
   {
     "id": "P09",
@@ -164,7 +191,13 @@
       "es": "App de obra social: consulta de medicamentos, recetas y otra información del afiliado.",
       "pt": "App de plano de saúde: consulta de medicamentos, receitas e outras informações do associado."
     },
-    "media": []
+    "media": [
+      { "id": "m1", "type": "image", "path": "media/P09/P09-01.png" },
+      { "id": "m2", "type": "image", "path": "media/P09/P09-02.png" },
+      { "id": "m3", "type": "image", "path": "media/P09/P09-03.png" },
+      { "id": "m4", "type": "image", "path": "media/P09/P09-04.png" },
+      { "id": "m5", "type": "video", "path": "media/P09/demo.mp4", "posterPath": "media/P09/demo-poster.jpg" }
+    ]
   },
   {
     "id": "P10",
@@ -181,7 +214,9 @@
       "es": "Mercado para comprar alimentos orgánicos directamente del productor.",
       "pt": "Marketplace para comprar alimentos orgânicos diretamente do produtor."
     },
-    "media": []
+    "media": [
+      { "id": "m1", "type": "image", "path": "media/P10/P10-01.png" }
+    ]
   },
   {
     "id": "P11",
@@ -198,7 +233,9 @@
       "es": "App de seguros: seguimiento de incidencias con la aseguradora y peritajes tras un accidente.",
       "pt": "App de seguros: acompanhamento de ocorrências com a seguradora e laudos periciais após um acidente."
     },
-    "media": []
+    "media": [
+      { "id": "m1", "type": "image", "path": "media/P11/P11-01.png" }
+    ]
   },
   {
     "id": "P12",
@@ -215,6 +252,8 @@
       "es": "App de comercio electrónico de ropa deportiva.",
       "pt": "App de e-commerce de roupas esportivas."
     },
-    "media": []
+    "media": [
+      { "id": "m1", "type": "image", "path": "media/P12/P12-01.png" }
+    ]
   }
 ]
