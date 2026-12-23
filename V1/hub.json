@@ -76,5 +76,9 @@
       }
     }
   ],
+  "game": {
+      "isEnabled": true,
+      "subtitle": { "en": "No bugs. No mercy. Ship it!", "es": "Sin bugs. Sin piedad. ¡A producción!", "pt": "Sem bugs. Sem piedade. Pra produção!" }
+    },
   "cv": { "isEnabled": true }
 }
